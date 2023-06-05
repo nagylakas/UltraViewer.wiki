@@ -7,13 +7,13 @@
 * Fixed program exit when changing the monitor in full-screen mode.
 
 ### 6.6.6:
-**Improved video quality from version 6.6.5.**
+* Improved video quality from version 6.6.5.
 
 ### 6.6.7:
-**Added a fast switch monitor button (left-click to switch between monitors 1, 2, 3...; right-click to switch to all monitors).**
-**Enabled drag-and-drop of files to toggle the chat window display.**
-**Added the ability to turn off the monitor remotely via Menu Settings > Tools > Turn off monitor.**
-**Fixed the issue where the premium version did not affect remote control speed.**
+* Added a fast switch monitor button (left-click to switch between monitors 1, 2, 3...; right-click to switch to all monitors).
+* Enabled drag-and-drop of files to toggle the chat window display.
+* Added the ability to turn off the monitor remotely via Menu Settings > Tools > Turn off monitor.
+* Fixed the issue where the premium version did not affect remote control speed.
 
 ### 6.6.8:
 * Upgraded the setup/installation progress to use the latest version of InnoSetup Compiler 6, fixing many previous setup issues and bugs.
@@ -77,7 +77,7 @@
 ### 6.6.37 (5/31/2023):
 * Fixed an error: program does not display on Windows 7.
 
-6.6.x (still working):
+### 6.6.x (still working):
 * Fix 4k resolution + 300% DPI cause small UI display
 * Switch side
 * Allow lock mouse and keyboard (view only)
