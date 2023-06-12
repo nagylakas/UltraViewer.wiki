@@ -77,6 +77,12 @@
 ### 6.6.37 (5/31/2023):
 * Fixed an error: program does not display on Windows 7.
 
+### 6.6.38 (6/6/2023):
+* The duplicate ID problem has been resolved for certain rare cases, specifically for PCs running Windows 11. As a result, the issue of Invalid Password has been eliminated.
+
+### 6.6.39 (6/8/2023):
+* Fixed address book error: nothing happens when clicking the add button.
+
 ### 6.6.x (still working):
 * Fix 4k resolution + 300% DPI cause small UI display
 * Switch side
